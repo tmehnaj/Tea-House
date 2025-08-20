@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailwind</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap"
+      rel="stylesheet"
+    />
+    <!-- font awesome -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+     <!-- css files -->
+      <link rel="stylesheet" href="./Styles/styles.css">
+      <!-- tailwind -->
+       <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="font-[Manrope]">
+        <main class="max-w-7xl mt-15 mx-auto">
+            <section class="border md:flex items-center gap-4 p">
+            <div class=""> 
+                <h1 class="text-5xl lg:font-7xl font-extrabold py-2">It's good <br>
+tea time at The <br> Tea House</h1>
+                <h4 class="my-5 text-gray-500 w-3/4">Tea and Botanical Solutions Supplier Give Optimum Satisfaction To Your Taste Buds.</h4>
+                <button class=" rounded-lg px-5 py-3 text-white bg-linear-to-r from-orange-400 to-red-500 font-bold">Explore More 
+                    <img class="inline" src="./images/arrow.png" alt="button arrow icon">
+                </button>
+            </div>
+            <div class="relative">
+                <img class="w-full" src="./images/banner.png" alt="glass of tea">
+                <div class="absolute flex items-center gap-4 bg-gray-100 shadow-lg rounded-lg px-2 px-2 md:px-5 md:py-7 top-95 right-80">
+                    <div><i class="fa-solid fa-star  text-2xl text-amber-500"></i></div>
+                    <div>
+                        <h3 class="">5.00</h3>
+                    <h4 class="">Trust Pilot Ratings</h4>
+                    </div>
+                </div>
+            </div>
+            </section>
+        </main>
+</body>
+</html>
